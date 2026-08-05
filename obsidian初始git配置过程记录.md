@@ -186,3 +186,5 @@ admin@yanjianlin MINGW64 /c/Users/admin/Documents/Obsidian Vault (main)
 $ git config --global --list
 
 ```
+
+end
