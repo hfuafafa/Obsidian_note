@@ -1,7 +1,5 @@
 [obsidian通过GIT插件自动更新到Github 连接问题排查_obsidian推送github服务器超时-CSDN博客](https://blog.csdn.net/weixin_46172181/article/details/151105750)
 
-![[企业微信截图_1785898765800.png]]
-
 [Obsidian配置git自动同步教程 - 技术破局站 - 博客园](https://www.cnblogs.com/lvwd/p/19658082)
 
 [【obsidian指南】配置obsidian git插件，实现obsidian数据定时同步到github仓库(Mac电脑)_obsidian github-CSDN博客](https://blog.csdn.net/qq_41653564/article/details/156830834)
@@ -187,4 +185,6 @@ $ git config --global --list
 
 ```
 
-end
+期间有出现报错--都指向代理![[企业微信截图_17859006632853.png]]
+
+![[企业微信截图_1785900696265.png]]
