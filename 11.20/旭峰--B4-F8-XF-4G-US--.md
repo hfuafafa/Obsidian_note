@@ -6,3 +6,4 @@ MCC/MNC:20809
 修改后的json
 ![[APNLIST.json]]
 
+验证方式：让客户在对应地区插上sim卡后上网
