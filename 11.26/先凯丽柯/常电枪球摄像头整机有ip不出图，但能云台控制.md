@@ -1,5 +1,6 @@
-1000台有7台异常，与正常整机设备交换sensor板后恢复正常，问题定位在sensor板上，debug串口排查出未识别未挂载sensor
-sensor中断  
+不走nvr 单独上线也不能出图 但是能控制。![[8fc148ba-a02c-4230-953b-8dbe998a81a8.jpg]]1000台有7台异常，与正常整机设备交换sensor板后恢复正常，问题定位在sensor板上，debug串口排查出未识别未挂载sensor
+
+具体debusensor中断  
 cat /proc/interrupts  
 ak_camera  
 encoder-irq
