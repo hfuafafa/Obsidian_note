@@ -97,27 +97,40 @@ echo "Release: $TAG (ID $REL_ID)"
 NAME="$(basename "$FILE")"
 ENC=$(python -c "import sys,urllib.parse; print(urllib.parse.quote(sys.argv[1], safe=''))" "$NAME")
 
-# 2. GitHub 不允许同名资产，先删旧的
-OLD_ID=$(gh_api "$API/releases/$REL_ID/assets" | python -c "
+# 2. 同名资产：大小一致就复用，避免「先删后传」之间上传失败造成云端空窗
+ASSET_JSON="$(gh_api "$API/releases/$REL_ID/assets")"
+MATCH="$(printf '%s' "$ASSET_JSON" | python -c "
 import sys, json
 name = sys.argv[1]
-print(next((a['id'] for a in json.load(sys.stdin) if a['name'] == name), ''))
-" "$NAME")
-if [ -n "$OLD_ID" ]; then
-    echo "发现同名资产，先删除旧版本…"
-    gh_api -X DELETE "$API/releases/assets/$OLD_ID" > /dev/null
+a = next((x for x in json.load(sys.stdin) if x['name'] == name), None)
+print('%s %s %s' % (a['id'], a['size'], a['browser_download_url']) if a else '')
+" "$NAME")"
+OLD_ID=""; OLD_SIZE=""; OLD_URL=""
+if [ -n "$MATCH" ]; then
+    OLD_ID="$(printf '%s' "$MATCH" | cut -d' ' -f1)"
+    OLD_SIZE="$(printf '%s' "$MATCH" | cut -d' ' -f2)"
+    OLD_URL="$(printf '%s' "$MATCH" | cut -d' ' -f3)"
 fi
 
-# 3. 上传（100 MB 级别可能需要几分钟）
-echo "上传中…"
-RESULT=$(curl -sS -m 1800 -X POST \
-    -H "Authorization: Bearer $TOKEN" \
-    -H "Accept: application/vnd.github+json" \
-    -H "Content-Type: application/octet-stream" \
-    --data-binary @"$FILE" \
-    "https://uploads.github.com/repos/$REPO/releases/$REL_ID/assets?name=$ENC")
-
-URL=$(printf '%s' "$RESULT" | python -c "import sys,json; print(json.load(sys.stdin).get('browser_download_url',''))")
+RESULT=""
+if [ -n "$OLD_ID" ] && [ "$OLD_SIZE" = "$SIZE" ] && [ "${FORCE:-0}" != "1" ]; then
+    echo "同名资产已存在且大小一致（${SIZE} 字节），直接复用，不重复上传。"
+    URL="$OLD_URL"
+else
+    if [ -n "$OLD_ID" ]; then
+        echo "发现同名旧资产，先删除再上传（想强制刷新可用 FORCE=1）…"
+        gh_api -X DELETE "$API/releases/assets/$OLD_ID" > /dev/null
+    fi
+    # 3. 上传（100 MB 级别可能需要几分钟）
+    echo "上传中…"
+    RESULT="$(curl -sS -m 1800 -X POST \
+        -H "Authorization: Bearer $TOKEN" \
+        -H "Accept: application/vnd.github+json" \
+        -H "Content-Type: application/octet-stream" \
+        --data-binary @"$FILE" \
+        "https://uploads.github.com/repos/$REPO/releases/$REL_ID/assets?name=$ENC")"
+    URL="$(printf '%s' "$RESULT" | python -c "import sys,json; print(json.load(sys.stdin).get('browser_download_url',''))")"
+fi
 if [ -z "$URL" ]; then
     echo "上传失败: $(printf '%s' "$RESULT" | head -c 400)" >&2
     exit 1
