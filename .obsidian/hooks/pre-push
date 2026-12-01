@@ -1,0 +1,37 @@
+#!/bin/sh
+# 每次 push 之前，把本地 main 尽力镜像到 GitLab 的 obsidian-sync 分支。
+#
+# 背景：公司 GitLab 的 main 是受保护分支（仅 Maintainer 可推），
+# 当前账号是 Developer，只能推非保护分支；origin 的自动推送只走 GitHub。
+# 这个钩子让 GitLab 也能跟着自动更新，且失败绝不阻断 GitHub 主链路。
+#
+# 若日后 main 权限放开、origin 配了双 pushurl，本钩子会自动停止镜像
+# （避免重复推送），届时可直接跑 scripts/setup-gitlab-sync.sh 切换成 main-to-main。
+
+[ "${WB_GITLAB_MIRROR:-}" = "1" ] && exit 0
+
+MIRROR=""
+while read -r local_ref local_sha remote_ref remote_sha; do
+    case "$remote_ref" in
+        refs/heads/main) MIRROR=1 ;;
+    esac
+done
+[ -n "$MIRROR" ] || exit 0
+
+N=$(git config --get-all remote.origin.pushurl 2>/dev/null | wc -l | tr -d ' ')
+if [ "${N:-0}" -ge 2 ]; then
+    exit 0
+fi
+
+if ! git ls-remote gitlab >/dev/null 2>&1; then
+    echo "[GitLab 镜像] 内网不可达或凭据失效，跳过本次镜像（不影响 GitHub）" >&2
+    exit 0
+fi
+
+if WB_GITLAB_MIRROR=1 git push --quiet gitlab HEAD:refs/heads/obsidian-sync >/dev/null 2>&1; then
+    echo "[GitLab 镜像] 已同步到 obsidian-sync 分支" >&2
+else
+    echo "[GitLab 镜像] 本次镜像失败（不影响 GitHub 推送）" >&2
+fi
+
+exit 0

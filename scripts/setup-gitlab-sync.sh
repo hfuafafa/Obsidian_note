@@ -24,9 +24,10 @@ case "${1:-}" in
     --status)
         echo "推送目标："
         git remote get-url --push --all origin | sed 's/^/  /'
-        echo "本地  : $(git rev-parse HEAD)"
-        echo "GitHub: $(git ls-remote origin refs/heads/main 2>/dev/null | cut -f1)"
-        echo "GitLab: $(git ls-remote gitlab refs/heads/main 2>/dev/null | cut -f1)"
+        echo "本地            : $(git rev-parse HEAD)"
+        echo "GitHub main     : $(git ls-remote origin refs/heads/main 2>/dev/null | cut -f1)"
+        echo "GitLab main     : $(git ls-remote gitlab refs/heads/main 2>/dev/null | cut -f1)"
+        echo "GitLab 镜像分支 : $(git ls-remote gitlab refs/heads/obsidian-sync 2>/dev/null | cut -f1)"
         exit 0
         ;;
     --disable)
@@ -126,10 +127,19 @@ if [ "${LEVEL:-0}" -eq 0 ]; then
 fi
 if [ "${LEVEL:-0}" -lt "${NEED:-40}" ]; then
     echo
-    echo "权限不足：GitLab 会返回 403 You are not allowed to push code to this project。" >&2
-    echo "token 本身没问题，这是项目成员角色限制，Guest 连非保护分支也推不了。" >&2
-    echo "请让项目管理员在 GitLab → Manage → Members 把 ${USERNAME} 提升为 Maintainer(40)，" >&2
-    echo "或在 Settings → Repository → Protected branches 放宽 main 的 push 权限。" >&2
+    echo "main 分支受保护（要求 ${NEED:-40}），当前角色 ${LEVEL:-0} 无法直接推 main。" >&2
+    echo "token 本身没问题，这是项目角色 / 分支保护设置。" >&2
+    if [ "${LEVEL:-0}" -ge 30 ]; then
+        echo "Developer 及以上可以推非保护分支：pre-push 钩子已把 main 自动镜像到" >&2
+        echo "GitLab 的 obsidian-sync 分支，内容其实已经在 GitLab 上了。" >&2
+        echo "想改成 main-to-main 真双同步，请让管理员二选一：" >&2
+        echo "  1) 把 ${USERNAME} 提升为 Maintainer(40)" >&2
+        echo "  2) Settings → Repository → Protected branches 把 main 的 Allowed to push 放宽到 Developers" >&2
+    else
+        echo "当前角色低于 Developer，连非保护分支也推不了。" >&2
+        echo "请让管理员在 GitLab → Manage → Members 把 ${USERNAME} 至少提升为 Developer(30)，" >&2
+        echo "或直接提升为 Maintainer(40)。" >&2
+    fi
     echo "为避免 obsidian-git 每 3 分钟报 403，本次不会把 GitLab 挂到自动推送上。" >&2
     exit 1
 fi

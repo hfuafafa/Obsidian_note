@@ -1,2 +1,3 @@
 .obsidian/hooks/pre-commit text eol=lf
+.obsidian/hooks/pre-push text eol=lf
 scripts/*.sh text eol=lf
