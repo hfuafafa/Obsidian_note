@@ -1,0 +1,930 @@
+NbA
+SPL 2019.10.0-V4.0.27
+spl[387us],ker[63678us]
+start_kernelsdio_err:<rwnx_mod_init,1024>: wait sdio probe 6000 ms timeout or error
+starting pid 38, tty '': '/etc/init.d/rcS'
+starting pid 45, tty '/dev/ttySAK0': '/sbin/getty -L ttySAK0 115200 vt100 '
+[70-01-01 00:00:06][       0.000s T] [app:74] Init 1 Camera System ...
+
+anyka login: sh: bad number
+[       6.781s][NK_DEVMSG_COM_Init:719]NK_LOS2UWLAN_Init wifi AIC8800M40B begin
+[6782][NK_LOS2UWLAN_Init][1087] ### v1.36 20260318_18:10
+
+[6783][NK_PF_MISC_InitFasyncDevHandle][235] [ERROR] open /dev/aic_cdev error
+[6783][NK_LOS2UWLAN_Init][1107] [ERROR] NK_PF_MISC_InitFasyncDevHandle error
+[       6.783s][NK_DEVMSG_COM_Init:725]NK_LOS2UWLAN_Init end
+daemon server build:Jul 11 2026, 14:53:22  net port:8925
+Connect server fail!: Connection refused
+nCreate idx = 1 1
+nCreate idx = 0 0
+Active thread listen in port:9025
+ClientGetActive() ret_code ret=-1
+
+
+DaemonActiveThread() Heartbeat restored, reset reconnect count
+[    0.000000] Booting Linux on physical CPU 0x0
+[    0.000000] Linux version 4.4.302-cip94 (root@embeded-jenkins) (gcc version 5.5.0 (Buildroot 2018.02.7_V1.0.04-g78fae67) ) #1 Mon Mar 30 16:41:17 CST 2026
+[    0.000000] CPU: ARM926EJ-S [41069265] revision 5 (ARMv5TEJ), cr=0005317f
+[    0.000000] CPU: VIVT data cache, VIVT instruction cache
+[    0.000000] Memory policy: Data cache writeback
+[    0.000000] ANYKA CPU KM01A (ID 0x535637)
+[    0.000000] On node 0 totalpages: 16383
+[    0.000000] free_area_init_node: node 0, pgdat c04086e0, node_mem_map c3f76020
+[    0.000000]   Normal zone: 128 pages used for memmap
+[    0.000000]   Normal zone: 0 pages reserved
+[    0.000000]   Normal zone: 16383 pages, LIFO batch:3
+[    0.000000] pcpu-alloc: s0 r0 d32768 u32768 alloc=1*32768
+[    0.000000] pcpu-alloc: [0] 0 
+[    0.000000] Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 16255
+[    0.000000] Kernel command line: ootargs=console=ttySAK0,115200n8 root=/dev/mtdblock6 rootfstype=romfs init=/sbin/init  mtdparts=spi-nor:64K@0x0(SPL),4K@0x10000(ENV),4K@0x11000(FLAG),184K@0x12000(UBOOT),64K@0x40000(DTB),3072K@0x50000(KERNEL),2560K@0x350000(ROOTFS),9856K@0x5D0000(APP),512K@0xF70000(CONF),64K@0xFF0000(FACTORY) mem=64M memsize=64M
+[    0.000000] PID hash table entries: 256 (order: -2, 1024 bytes)
+[    0.000000] Dentry cache hash table entries: 8192 (order: 3, 32768 bytes)
+[    0.000000] Inode-cache hash table entries: 4096 (order: 2, 16384 bytes)
+[    0.000000] Memory: 34752K/65532K available (3037K kernel code, 124K rwdata, 804K rodata, 140K init, 184K bss, 30780K reserved, 0K cma-reserved)
+[    0.000000] Virtual kernel memory layout:
+[    0.000000]     vector  : 0xffff0000 - 0xffff1000   (   4 kB)
+[    0.000000]     fixmap  : 0xffc00000 - 0xfff00000   (3072 kB)
+[    0.000000]     vmalloc : 0xc4800000 - 0xff800000   ( 944 MB)
+[    0.000000]     lowmem  : 0xc0000000 - 0xc4000000   (  64 MB)
+[    0.000000]     modules : 0xbf000000 - 0xc0000000   (  16 MB)
+[    0.000000]       .text : 0xc0008000 - 0xc02ff918   (3039 kB)
+[    0.000000]       .init : 0xc03cb000 - 0xc03ee000   ( 140 kB)
+[    0.000000]       .data : 0xc03ee000 - 0xc040d3f8   ( 125 kB)
+[    0.000000]        .bss : 0xc040d3f8 - 0xc043b71c   ( 185 kB)
+[    0.000000] SLUB: HWalign=32, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+[    0.000000] NR_IRQS:160
+[    0.000000] ak3918av100_fixed_clk: 860 
+[    0.000000] ak3918av100_fixed_clk: 430 
+[    0.000000] ak3918av100_fixed_clk: 200 
+[    0.000000] clocksource: ak_cs_timer: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 159271703898 ns
+[    0.000010] sched_clock: 32 bits at 12MHz, resolution 83ns, wraps every 178956970966ns
+[    0.000532] Calibrating delay loop (skipped) preset value.. 442.36 BogoMIPS (lpj=2211840)
+[    0.000553] pid_max: default: 32768 minimum: 301
+[    0.000672] Mount-cache hash table entries: 1024 (order: 0, 4096 bytes)
+[    0.000687] Mountpoint-cache hash table entries: 1024 (order: 0, 4096 bytes)
+[    0.001261] CPU: Testing write buffer coherency: ok
+[    0.001748] Setting up static identity map for 0x80008400 - 0x800084cc
+[    0.003191] devtmpfs: initialized
+[    0.004534] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns
+[    0.004571] futex hash table entries: 256 (order: -1, 3072 bytes)
+[    0.004869] pinctrl core: initialized pinctrl subsystem
+[    0.005516] NET: Registered protocol family 16
+[    0.005759] DMA: preallocated 16 KiB pool for atomic coherent allocations
+[    0.011685] On-chip L2 memory initialized
+[    0.014681] ak-pinctrl 20170000.gpio: ak_pinctrl_probe 2527
+[    0.014734] ak-pinctrl 20170000.gpio: gpio_base 0xf0170000 gpio_base_pa 0x20170000
+[    0.014839] ak_pinctrl_probe irq: 16
+[    0.015461] gpiochip_add_data: registered GPIOs 0 to 104 on device: ak-pinctrl
+[    0.015722] of_get_named_gpiod_flags: parsed 'wakeup-notic-gpio' property of node '/soc/mmc2@201B0000[0]' - status (0)
+[    0.015735] device_notic_soc:gpio68 flags:1
+[    0.015765] of_get_named_gpiod_flags: parsed 'soc-status-notic-gpio' property of node '/soc/mmc2@201B0000[0]' - status (0)
+[    0.015775] soc_notic_device:gpio69 flags:1
+[    0.016614] i2c /dev entries driver
+[    0.016703] board_version = 0x60006
+[    0.016799] [_check_doubleLens_single_sensor_enable:540]get singsle sensor en gpio2:0
+[    0.017021] media: Linux media interface: v0.10
+[    0.017093] Linux video capture interface: v2.00
+[    0.018214] qs_np: c3f503a4
+[    0.018234] ircut_set_to_default: 1
+[    0.018292] of_get_named_gpiod_flags: parsed 'ircut_a_gpio' property of node '/quick_start/dev0_attr[0]' - status (0)
+[    0.018323] of_get_named_gpiod_flags: parsed 'ircut_b_gpio' property of node '/quick_start/dev0_attr[0]' - status (0)
+[    0.018449] clocksource: Switched to clocksource ak_cs_timer
+[    0.020305] NET: Registered protocol family 2
+[    0.020498] IP idents hash table entries: 2048 (order: 2, 16384 bytes)
+[    0.021219] TCP established hash table entries: 1024 (order: 0, 4096 bytes)
+[    0.021255] TCP bind hash table entries: 1024 (order: 0, 4096 bytes)
+[    0.021280] TCP: Hash tables configured (established 1024 bind 1024)
+[    0.021356] UDP hash table entries: 256 (order: 0, 4096 bytes)
+[    0.021380] UDP-Lite hash table entries: 256 (order: 0, 4096 bytes)
+[    0.021578] NET: Registered protocol family 1
+[    0.021798] AK Power Management, (c) 2021 ANYKA
+[    0.022217] of_get_named_gpiod_flags: parsed 'button-gpio' property of node '/pm_standby/mem[0]' - status (0)
+[    0.022251] Not config wakeup source.
+[    0.022344] device_notic_soc: 68 device_notic_soc_flags:1
+[    0.022386] of_get_named_gpiod_flags: parsed 'wakeup-gpio' property of node '/pm_standby/standby[0]' - status (0)
+[    0.022402] ak_pm_probe , line:888 , pm Driver probe
+[    0.024257] jffs2: version 2.2. @ 2001-2006 Red Hat, Inc.
+[    0.024321] romfs: ROMFS MTD (C) 2007 Red Hat, Inc.
+[    0.024525] io scheduler noop registered (default)
+[    0.025318] AKxx uart driver init, (c) 2023 ANYKA
+[    0.025776] 20130000.uart0: ttySAK0 at MMIO 0x20130000 (irq = 11, base_baud = 12500000) is a AK
+[    0.026214] console [ttySAK0] enabled
+[    0.026881] register nkdev driver
+[    0.027948] sfc_nor_read_id: jedec 0x204018
+[    0.028397] sfc_nor_scan: sfc frequency is 100000000
+[    0.028477] xm25qh128d (16384 Kbytes)
+[    0.028539] 10 cmdlinepart partitions found on MTD device spi-nor
+[    0.028550] Creating 10 MTD partitions on "spi-nor":
+[    0.028566] 0x000000000000-0x000000010000 : "SPL"
+[    0.029905] 0x000000010000-0x000000011000 : "ENV"
+[    0.031135] 0x000000011000-0x000000012000 : "FLAG"
+[    0.032376] 0x000000012000-0x000000040000 : "UBOOT"
+[    0.033649] 0x000000040000-0x000000050000 : "DTB"
+[    0.034950] 0x000000050000-0x000000350000 : "KERNEL"
+[    0.036254] 0x000000350000-0x0000005d0000 : "ROOTFS"
+[    0.037599] 0x0000005d0000-0x000000f70000 : "APP"
+[    0.039032] 0x000000f70000-0x000000ff0000 : "CONF"
+[    0.040243] 0x000000ff0000-0x000001000000 : "FACTORY"
+[    0.041486] Anyka SFCv2 driver register success
+[    0.042529] ak_wdt_init: watchdog register...
+[    0.043643] NET: Registered protocol family 17
+[    0.044778] hctosys: unable to open rtc device (rtc0)
+[    0.057558] VFS: Mounted root (romfs filesystem) readonly on device 31:6.
+[    0.057822] devtmpfs: mounted
+[    0.058233] /mnt :0
+[    0.058662] /sys :0
+[    0.058671] jffs2 init
+[    0.058678] mount /dev/mtdblock8 at /etc/jffs2
+[    0.059236] random: nonblocking pool is initialized
+[    0.065898] mount config ret:0
+[    0.067114] [len_bin size: 541]
+[    0.067501] camera_get_sensor_id: read /etc/jffs2/sensor_match sensor ID: 0x23360f (len=8)
+[    0.067521] romfs_load_ko: g_strSensorId:0x23360f
+[    0.067532] kload:/init/ak_i2c.ko
+[    0.067858] romfs: [romfs] file_atual_size:19116
+[    0.069140] ak_i2c: loading out-of-tree module taints kernel.
+[    0.069716] load_module->ak_i2c
+[    0.070696] ak-i2c 20150000.i2c0: sda-delay property is not exist
+[    0.070722] ak-i2c 20150000.i2c0: interval_scale property is not exist
+[    0.071180] i2c-0:  AK I2C adapter
+[    0.071525] ak-i2c 201c0000.i2c2: sda-delay property is not exist
+[    0.071545] ak-i2c 201c0000.i2c2: interval_scale property is not exist
+[    0.072088] i2c-2:  AK I2C adapter
+[    0.072591] kload:/init/ak_ion.ko
+[    0.073755] load_module->ak_ion
+[    0.074794] ion_pages_sync_for_device-dir=0
+[    0.075098] kload:/init/ak_vi.ko
+[    0.075585] romfs: [romfs] file_atual_size:303592
+[    0.095736] load_module->ak_vi
+[    0.100512] isp addr 0 start:0x21200000,end:0x2121ffff
+[    0.100583] pp addr 1 start:0x21220000,end:0x21227fff
+[    0.100652] vi cap 2 start:0x21228000,end:0x2122ffff
+[    0.100719] iss: 3 start:0x2123f000,end:0x2123ffff
+[    0.100785] csi 4 start:0x21230000,end:0x21237fff
+[    0.100852] mipi controller: 5 start:0x80002a8,end:0x80003a7
+[    0.101246] parse_resource could not get csi1_sclk
+[    0.101275] parse_resource could not get csi2_sclk
+[    0.101288] parse_resource could not get csi3_sclk
+[    0.101383] irq_err:1, irq:2
+[    0.101414] parse_mipi mipi_lane_swap:0x140352, mipi_dndp_swap:0x0
+[    0.101425] mipi_switch_parse_init, no mipi_switchs 
+[    0.101456] number of ak video subdev: 1
+[    0.103529] config_csi_clk csi0_sclk, idex:0
+[    0.103604] connect_bridge_init 
+[    0.103615] ak_camera_probe hw->sensor_gc:0
+[    0.103633] ak_ion_get_idev ok
+[    0.103668] ion_client_create ok
+[    0.103896] kload:/init/ak_vicap.ko
+[    0.104436] romfs: [romfs] file_atual_size:32908
+[    0.107286] load_module->ak_vicap
+[    0.107926] CAP(I):ak_vicap_probe:953
+[    0.107948] vicap addr 0 start:0x21228000,end:0x2122ffff
+[    0.108000] iss addr 0 start:0x2123f000,end:0x2123ffff
+[    0.108066] mipi ctrl addr 0 start:0x21230000,end:0x21237fff
+[    0.108128] mipi dphy addr 0 start:0x80002a8,end:0x80102a7
+[    0.108209] ak_vicap_probe, no pwm, pinctrl:ffffffed
+[    0.108459] kload:/init/ak_isp.ko
+[    0.109003] romfs: [romfs] file_atual_size:121740
+[    0.118006] load_module->ak_isp
+[    0.119003] kload:/init/ak_pp.ko
+[    0.119914] romfs: [romfs] file_atual_size:56304
+[    0.124256] load_module->ak_pp
+[    0.124694] AK PP Driver  Module_init
+[    0.124863] [ak_pp_probe][1988]
+[    0.124921] pp iss addr 0 start:0x2123f000,end:0x2123ffff
+[    0.125226] kload:/init/detect_sid.ko i2c_num=2
+[    0.126712] load_module->detect_sid
+[    0.127379] diff name:sensor_0x23370f.ko addr0=0x30 addr1=0x30 MIPI_LANES_SWAP=0x8556 g_sensorNum=1 g_strSensorId:0x23360f
+[    0.127412] kload:/init/sensor_0x23360f.ko addr0=0x30 addr1=0x30 MIPI_LANES_SWAP=0x8556 g_sensorNum=1 check_id=1
+[    0.127937] romfs: [romfs] file_atual_size:38724
+[    0.131290] load_module->sensor_sc2337p
+[    0.132038] sc2337p_probe Jun 10 2026 10:51:50
+[    0.132113] of_get_named_gpiod_flags: parsed 'reset-gpio' property of node '/soc/i2c2@201c0000/camera@0x30[0]' - status (0)
+[    0.132142] of_get_named_gpiod_flags: parsed 'pwdn-gpio' property of node '/soc/i2c2@201c0000/camera@0x30[0]' - status (-22)
+[    0.132164] of_get_named_gpiod_flags: parsed 'fsync-gpio' property of node '/soc/i2c2@201c0000/camera@0x30[0]' - status (0)
+[    0.132186] of_get_named_gpiod_flags: parsed 'power-gpio' property of node '/soc/i2c2@201c0000/camera@0x30[0]' - status (-22)
+[    0.132216] of_get_named_gpiod_flags: can't parse 'switch-gpio' property of node '/soc/i2c2@201c0000/camera@0x30[0]'
+[    0.132225] switch:-2, value:0
+[    0.136752] id:cb3a
+[    0.136805] sc2337p_sen_get_parameter_func param:8217 not support
+[    0.136815] vi_dev_fill_sensor_info get sensor raw_format fail
+[    0.136824] vi_dev_fill_sensor_info hw->sensor_gc:0
+[    0.137157] client_new_addr 1439 new_addr0:0x30
+[    0.137179] i2c i2c-2: sc2337p Probed success, subdev:c3a3d01c
+[    0.137186] sensor_sys_init
+[    0.137399] kload:/init/ak_saradc.ko
+[    0.139053] load_module->ak_saradc
+[    0.140749] kload:/init/ak_ircut.ko
+[    0.142017] load_module->ak_ircut
+[    0.142606] ircut_probe
+[    0.142630] mode_str:dual-wire
+[    0.142677] of_get_named_gpiod_flags: parsed 'ircut_a_gpio' property of node '/ircut0[0]' - status (0)
+[    0.142707] of_get_named_gpiod_flags: parsed 'ircut_b_gpio' property of node '/ircut0[0]' - status (0)
+[    0.142716] dual gpio_a:57, value_a:1
+[    0.142724] dual gpio_b:59, value_b:1
+[    0.142964] kload:/init/ak_venc_adapter.ko UseExtStreamBuf=1
+[    0.143626] romfs: [romfs] file_atual_size:615640
+[    0.188343] load_module->ak_venc_adapter
+[    0.189650] [181]:[venc_cb_module_reset:1006]: reset the encoder reg：0xf0008000 0x91118191!
+[    0.189650]  
+[    0.189829] [181]:[venc_adapter_probe:6645]: enter param 81.
+[    0.189829]  
+[    0.189951] [181]:[venc_adapter_probe:6669]: get encoder irq 3!
+[    0.189951]  
+[    0.190056] [181]:[venc_adapter_probe:6679]: clk frq 266240000.
+[    0.190056]  
+[    0.190133] [181]:[venc_adapter_probe:6742]: encoder_dev.enc_remap_addr c49c0000
+[    0.190133]  
+[    0.190468] [182]:[venc_adapter_probe:6804]: get ion idev ok 
+[    0.190468]  
+[    0.191668] venc_adapter_probe exit 0x3000000 
+[    0.191964] kload:/init/ak_venc_bridge.ko
+[    0.192657] romfs: [romfs] file_atual_size:33692
+[    0.195626] load_module->ak_venc_bridge
+[    0.196280] [187]:[ak_venc_register_bridge_callbacks:3881]: enter bridge2enc_cb 0xbf14a530 
+[    0.196362] umap_bridge_init
+[    0.196658] kload:/init/motor.ko
+[    0.197399] romfs: [romfs] file_atual_size:28856
+[    0.200217] load_module->motor
+[    0.200913] motor channel: name =  PAN_H_0, state = 0, steps = 0, direction = 2, beat = 8, cur_pos = 0, max_pos = 2147483647
+[    0.200938] motor channel: name =  PAN_V_0, state = 0, steps = 0, direction = 2, beat = 8, cur_pos = 0, max_pos = 2147483647
+[    0.202382] i2c send failed
+[    0.202395] motor dev init failed
+[    0.202628] i2c send failed
+[    0.202634] motor dev init failed
+[    0.202642] init_motor_dev error ret = 0x10100
+[    0.202877] motor init success
+[    0.202985] kload:/init/ak_quick_start.ko g_viNum=1 gCfg="/init/0x23360f.conf"
+[    0.203692] romfs: [romfs] file_atual_size:126692
+[    0.213163] load_module->ak_quick_start
+[    0.213905] <ak_quick_start_probe> enter
+[    0.213948] <ak_quick_start_probe> misc_register
+[    0.215173] arc cfg version 4
+[    0.215189] -------------------------------- head (8 Bytes)
+[    0.215199]   u32crc: 0x326df9c4     | u32Version: 4
+[    0.215207] -------------------------------- ViCommon (12 Bytes)
+[    0.215217]   SensorNum: 1           | StitchType: 0         | InterfMode: 0         | Res: [0,0]
+[    0.215226] -------------------------------- stQIspInfo (480 Bytes)
+[    0.215238]     ch:0 SensorID:       | nCurDayNight: 1       | D2N_threshold: 1000   | N2D_threshold: 360
+[    0.215248]     nIrCutType: 1        | nLightMode: 0         | nMirror: 1            | nFlip: 1
+[    0.215259]     gpioIrcutA: 59       | gpioIrcutB: 57        | gpioInFerred: 55      | gpioWhiteLight: 56
+[    0.215267] -------------------------------- stQIspInfo (480 Bytes)
+[    0.215277]     ch:0 SensorID:       | nCurDayNight: 0       | D2N_threshold: 0      | N2D_threshold: 0
+[    0.215287]     nIrCutType: 0        | nLightMode: 0         | nMirror: 0            | nFlip: 0
+[    0.215298]     gpioIrcutA: 0        | gpioIrcutB: 0         | gpioInFerred: 0       | gpioWhiteLight: 0
+[    0.215306] -------------------------------- stQIspInfo (480 Bytes)
+[    0.215316]     ch:0 SensorID:       | nCurDayNight: 0       | D2N_threshold: 0      | N2D_threshold: 0
+[    0.215326]     nIrCutType: 0        | nLightMode: 0         | nMirror: 0            | nFlip: 0
+[    0.215336]     gpioIrcutA: 0        | gpioIrcutB: 0         | gpioInFerred: 0       | gpioWhiteLight: 0
+[    0.215344] -------------------------------- stQIspInfo (480 Bytes)
+[    0.215355]     ch:0 SensorID:       | nCurDayNight: 0       | D2N_threshold: 0      | N2D_threshold: 0
+[    0.215365]     nIrCutType: 0        | nLightMode: 0         | nMirror: 0            | nFlip: 0
+[    0.215375]     gpioIrcutA: 0        | gpioIrcutB: 0         | gpioInFerred: 0       | gpioWhiteLight: 0
+[    0.215382] 
+[    0.215389] -------------------------------- Vpss (84 Bytes)
+[    0.215396]   VpssChn[0]:
+[    0.215406]     Chn: 0               | Width: 2560           | Height: 1440          | FrameRate: 15
+[    0.215416]     DataType: 0  | FrameMode: 1          | Depth: 3              | Res: [0,0]
+[    0.215423]   VpssChn[1]:
+[    0.215433]     Chn: 1               | Width: 800            | Height: 448           | FrameRate: 15
+[    0.215443]     DataType: 0  | FrameMode: 0          | Depth: 2              | Res: [0,0]
+[    0.215450]   VpssChn[2]:
+[    0.215460]     Chn: 2               | Width: 640            | Height: 384           | FrameRate: 0
+[    0.215470]     DataType: 4  | FrameMode: 0          | Depth: 2              | Res: [0,0]
+[    0.215476] 
+[    0.215483] -------------------------------- Venc (200 Bytes)
+[    0.215491]   VencChn[0]:
+[    0.215500]     ProfileType: 4       | EncodeType: 3         | Resolution: 3         | Width: 2560
+[    0.215511]     Height: 1440         | BrMode: 1             | Quality: 48           | Bitrate: 1536
+[    0.215521]     FrameRate: 15        | MinQp: 28             | MaxQp: 48             | InitQp: 100
+[    0.215532]     IFrameMinQp: 28      | IFrameMaxQp: 40       | IFrameMaxSize: 100    | FrameInterval: 10
+[    0.215543]     FrameGop: 150        | FrameDepth: 3         | SmartMode: 0          | SmartGoplen: 150
+[    0.215554]     SmartQuality: 20     | SmartStaticValue: 550 | MaxPictureSize: 700   | EncodeMode: 1
+[    0.215563]     Res: [0,0,0,0]       | 
+[    0.215570]   VencChn[1]:
+[    0.215579]     ProfileType: 4       | EncodeType: 3         | Resolution: 21        | Width: 800
+[    0.215589]     Height: 448  | BrMode: 1             | Quality: 38           | Bitrate: 384
+[    0.215599]     FrameRate: 15        | MinQp: 20             | MaxQp: 38             | InitQp: 100
+[    0.215610]     IFrameMinQp: 25      | IFrameMaxQp: 40       | IFrameMaxSize: 100    | FrameInterval: 10
+[    0.215620]     FrameGop: 150        | FrameDepth: 2         | SmartMode: 0          | SmartGoplen: 150
+[    0.215631]     SmartQuality: 20     | SmartStaticValue: 550 | MaxPictureSize: 0     | EncodeMode: 1
+[    0.215640]     Res: [0,0,0,0]       | 
+[    0.215647] ARC Cfg Init Success
+[    0.215659] isp_quick_priv->bining_mode:1
+[    0.215677] dts dual_stitch_idex:0
+[    0.215684] dts dual_mode:0
+[    0.215692] isp_quick_priv->capture_sequence_id[0]:0
+[    0.215700] isp_quick_priv->capture_sequence_id[1]:1
+[    0.215708] isp_quick_priv->capture_sequence_id[2]:2
+[    0.215716] isp_quick_priv->capture_sequence_id[3]:3
+[    0.215772] node_isp_set_clk
+[    0.215817] node_isp_set_clk isp_clk:143333333
+[    0.216056] priv_dma_alloc req_len:72800, dma_addr:0x81500000, act_len:73728
+[    0.216229] priv_dma_alloc req_len:62208, dma_addr:0x81512000, act_len:65536
+[    0.216567] mipi_create,739 
+[    0.216595] mipi_set_port_id,89 
+[    0.216607] sc2337p_sen_get_parameter_func param:8220 not support
+[    0.216616] get_config_vc_info_form_sensor,742, get vc flag fail 
+[    0.216658] [pp_create][1839]
+[    0.217008] [pp_create][1896] preg_palette = 0x83b14000
+[    0.217030] [pp_create][1897] preg_ch1 = 0x83b16000
+[    0.217039] [pp_create][1898] preg_ch2 = 0x83b08000
+[    0.217048] [pp_create][1899] preg_ch3 = 0x83b0b000
+[    0.217081] node_pp_set_clk
+[    0.217103] ak3918av100_factor_clk: enter ak_factor_pllx_pp_set_rate, parent_rate = 860000000
+[    0.217124] ak3918av100_factor_clk: ak_factor_pllx_pp_set_rate: PP CLK 860MHz->430Mhz(1)
+[    0.217135] ak3918av100_factor_clk: ak_factor_pllx_pp_set_rate: 0x11c 0xc1118145,factor:1
+[    0.217156] node_pp_set_clk vpp_clk:430000000
+[    0.217283] file_num:1, dev_id:0
+[    0.217355] of_get_named_gpiod_flags: parsed 'ircut_a_gpio' property of node '/quick_start/dev0_attr[0]' - status (0)
+[    0.217389] of_get_named_gpiod_flags: parsed 'ircut_b_gpio' property of node '/quick_start/dev0_attr[0]' - status (0)
+[    0.217415] of_get_named_gpiod_flags: parsed 'irled_gpio' property of node '/quick_start/dev0_attr[0]' - status (0)
+[    0.217439] of_get_named_gpiod_flags: parsed 'whiteled_gpio' property of node '/quick_start/dev0_attr[0]' - status (0)
+[    0.217469] misc_info->capture_sequence_id:-1
+[    0.217954] /etc/jffs2/vi_config.bin is exist
+[    0.218251] Sync vi0 DayNight 0 -> 1
+[    0.218272] quick_start_get_misc_and_chn_attr dev0, D2N_Thres:1000,N2N_Thres:360,pre_day_night_mode = 1,mirror=1,flip=1
+[    0.218282] qs_priv->capture_sequence_id[0]:0
+[    0.218294] isp_quick_start_gpio_init ircut_nb: 57, ircut_nb1: 59, irfeed_nb: 55, whiteled_gpio: 56
+[    0.218320] qs_priv->y_plane_size:0
+[    0.218328] qs_priv->u_plane_size:0
+[    0.218335] qs_priv->v_plane_size:0
+[    0.218343] ak_quick_start_probe isp quick start get misc attr OK
+[    0.218603] /etc/jffs2/venc_config.bin is exist
+[    0.218765] ak_quick_start_probe isp_quick_start_vi_main start
+[    0.219034] node_pp_set_quick_start_flag quick_start_flag:1
+[    0.219049] Set quick start [1]
+[    0.219070] sc2337p_core_s_ctrl cmd:12293 not support
+[    0.219079] sc2337p_core_s_ctrl cmd:12293 not support
+[    0.219087] set_sensor_nomal_mode set normal mode:1 fail
+[    0.219097] err:cmd=0x103,ret:-1
+[    0.219104] no binnig mode
+[    0.219113] file_name:/init/0x23360f.conf
+[    0.219446] romfs: [romfs] file_atual_size:144180
+[    0.226747] isp conf 3DNR format is 2 
+[    0.229280] isp_module_init, mirror_en = 1 ,flip_en =1
+[    0.229955] fps_ctrl_update_intput, ctrl_in_fps:15, ctrl_out_fps:15 
+[    0.229977] fps_ctrl_update_intput, ctrl_in_fps:15, ctrl_out_fps:15 
+[    0.229987] fps_ctrl_update_intput, ctrl_in_fps:15, ctrl_out_fps:15 
+[    0.229997] fps_ctrl_update_intput, ctrl_in_fps:15, ctrl_out_fps:15 
+[    0.230017] sensor->fps:15
+[    0.230028] sc2337p_set_init_fps, fps = 15
+[    0.230043] fps_ctrl_update_intput, ctrl_in_fps:15, ctrl_out_fps:15 
+[    0.230053] fps_ctrl_update_intput, ctrl_in_fps:15, ctrl_out_fps:15 
+[    0.230062] fps_ctrl_update_intput, ctrl_in_fps:15, ctrl_out_fps:15 
+[    0.230071] fps_ctrl_update_intput, ctrl_in_fps:15, ctrl_out_fps:15 
+[    0.230080] SET_SENSOR_FPS 15 succeedded!
+[    0.230098] sc2337p_sen_get_parameter_func param:8219 not support
+[    0.230105] no get EXP_LONG_TIME from sensor
+[    0.230114] sc2337p_sen_get_parameter_func param:8215 not support
+[    0.230130] [fast_ae] long_exp_time:3000 
+[    0.230138] [fast_ae] long_exp_time:3000 
+[    0.230158] target_lumi =42 ,max_exp=2400 
+[    0.230170] target_lumi =42,max_exp=2400,max_again=32768 
+[    0.230185] [fast_ae] est_ae:(256,256,256,358) 
+[    0.230198] sensor_set_fast_ae-exp_time:358
+[    0.230553] open /etc/jffs2/lumi_ae_table.bin fd =c390b280 
+[    0.230775] header.version:10601
+[    0.230825] fast_ae_init[0] done ,mode=0,ver=fastae_lib-V1.1.3
+[    0.230842] isp_quick_start_vi_main fast_ae init ok,init_fps=15,init_ae=91648
+[    0.230866] dev_info->crop_width:1920
+[    0.230873] dev_info->crop_height:1080
+[    0.230895] w:1920 h:1080
+[    0.230909] init CROP succeedded! reset to CROP[1920, 1080]
+[    0.230923] GET_CURRENT_PAD succeedded!
+[    0.230933] qs_set_vicap_res w:1920, h:1080
+[    0.230953] GET_CURRENT_PAD succeedded! pad id: 0
+[    0.230963] create set_3dnr_size:2723840, isp_3dnr_format_type:1
+[    0.230997] LISP(E): [isp_set][593] y_plane_size:1815892, u_plane_size:453972, v_plane_size:453972
+[    0.231010] LISP(E): [isp_set][610] name:isp-0, _3dnr_ref_size:2723836
+[    0.231253] priv_dma_alloc req_len:2723836, dma_addr:0x81522000, act_len:2723840
+[    0.231292] isp ak_vb2_dc_alloc 559 chn:0-0-0
+[    0.231336] ISP init CROP succeedded! reset to CROP[1920, 1080]
+[    0.231357] GET_SENSOR_FPS succeedded! sensor fps: 0
+[    0.231376] fps_ctrl_update_output, ctrl_in_fps:15, ctrl_out_fps:15 
+[    0.231389] Set dev[0] chn[0] fps  [0]
+[    0.231402] fps_ctrl_update_output, ctrl_in_fps:15, ctrl_out_fps:15 
+[    0.231412] Set dev[0] chn[1] fps  [0]
+[    0.231424] fps_ctrl_update_output, ctrl_in_fps:15, ctrl_out_fps:15 
+[    0.231433] Set dev[0] chn[2] fps  [0]
+[    0.231444] ch0 chn_buf_num(depth):3
+[    0.231454] isp_qs_set_chnn_attr buf_len:5529600 slice_num 2 
+[    0.231465] dev_id:0,  chn_id:0, mode:1, slice_num:2, block_num:2 
+[    0.231472] done_mode.mode:1 
+[    0.231483] Set chn mode [1]
+[    0.231495] Set chn slice num [2]
+[    0.231505] Set chn block num [2]
+[    0.231513] set vi channel[0] mode:[1]
+[    0.231701] init CROP succeedded! reset to CROP[1920, 1080]
+[    0.231714] set vi channel[0] crop: left[0] top[0] w[1920] h[1080]
+[    0.231734] PP(INFO):[pp_set_chn_res][730] chn_width:2560 chn_height:1440
+[    0.231754] set vi channel[0] res w[2560] h[1440]
+[    0.231774] Set Chn [0] buf size [5529600]
+[    0.231783] set vi channel[0] buf size[5529600]
+[    0.231791] ch1 chn_buf_num(depth):2
+[    0.231800] isp_qs_set_chnn_attr buf_len:540672 slice_num 3 
+[    0.231811] dev_id:0,  chn_id:1, mode:0, slice_num:3, block_num:3 
+[    0.231818] done_mode.mode:0 
+[    0.231829] Set chn mode [0]
+[    0.231837] set vi channel[1] mode:[0]
+[    0.231855] init CROP succeedded! reset to CROP[1920, 1080]
+[    0.231866] set vi channel[1] crop: left[0] top[0] w[1920] h[1080]
+[    0.231881] PP(INFO):[pp_set_chn_res][730] chn_width:800 chn_height:448
+[    0.231896] set vi channel[1] res w[800] h[448]
+[    0.231910] Set Chn [1] buf size [540672]
+[    0.231918] set vi channel[1] buf size[540672]
+[    0.231926] ch2 chn_buf_num(depth):2
+[    0.231935] isp_qs_set_chnn_attr buf_len:737280 slice_num 3 
+[    0.231945] dev_id:0,  chn_id:2, mode:0, slice_num:3, block_num:3 
+[    0.231952] done_mode.mode:0 
+[    0.231963] Set chn mode [0]
+[    0.231970] set vi channel[2] mode:[0]
+[    0.231988] init CROP succeedded! reset to CROP[1920, 1080]
+[    0.231999] set vi channel[2] crop: left[0] top[0] w[1920] h[1080]
+[    0.232013] PP(INFO):[pp_set_chn_res][730] chn_width:640 chn_height:384
+[    0.232027] set vi channel[2] res w[640] h[384]
+[    0.232041] Set Chn [2] buf size [737280]
+[    0.232048] set vi channel[2] buf size[737280]
+[    0.232056] ak_quick_start_probe isp_quick_start_vi_main OK
+[    0.232065] ak_quick_start_probe isp_quick_start_vi_enable start
+[    0.232073] isp_quick_start_vi_enable isp_qs_set_dev_enable 
+[    0.232086] vicap SET_LINK_PADS succeedded! 
+[    0.232114] ak_vb2_queue_setup chn:0-0-0 *num_buffers:1, sizeimage:5529600
+[    0.232122] node_pp_set_chn_output_format_params
+[    0.232143] PP(INFO):[pp_set_chn_res][730] chn_width:2560 chn_height:1440
+[    0.232396] priv_dma_alloc req_len:2764800, dma_addr:0x817bb000, act_len:2764800
+[    0.232446] PP(INFO):[pp_set_chn_buf_addr][827] profile_id = 0, chn_id = 0, chn_frame_yuv_size = 2764800,             chn_buf_paddr = 0x817bb000, chn_buf_vaddr = 0xc4eeb000, is_alloc = 1,             chn_buf_start_index = 0, chn_buf_num = 2,             chn_y_offset[0] = 0x0, chn_u_offset[0] = 0x1c2000, chn_v_offset[0] = 0x0,             chn_y_offset[1] = 0x0, chn_u_offset[1] = 0x0, chn_v_offset[1] = 0x0,             chn_y_offset[2] = 0x0, chn_u_offset[2] = 0x0, chn_v_offset[2] = 0x0,             chn_y_offset[3] = 0x0, chn_u_offset[3] = 0x0, chn_v_offset[3] = 0x0
+[    0.232475] ak_vb2_dc_alloc 2522 chn:0-0-0
+[    0.232490] ak_vb2_dc_alloc vaddr:c4eeb000, dma_addr:0x817bb000, size:5529600, users:0/1
+[    0.232502] ak_vb2_dc_cookie 2632
+[    0.232544] vaddr [c382cf80]
+[    0.232554] start_addr:c382cf80, v4l2_buf.length:5529600
+[    0.232580] ak_vb2_queue_setup chn:0-0-1 *num_buffers:2, sizeimage:537600
+[    0.232589] node_pp_set_chn_output_format_params
+[    0.232607] PP(INFO):[pp_set_chn_res][730] chn_width:800 chn_height:448
+[    0.232813] priv_dma_alloc req_len:1081344, dma_addr:0x81a5e000, act_len:1081344
+[    0.232866] PP(INFO):[pp_set_chn_buf_addr][827] profile_id = 0, chn_id = 1, chn_frame_yuv_size = 1081344,             chn_buf_paddr = 0x81a5e000, chn_buf_vaddr = 0xc5193000, is_alloc = 1,             chn_buf_start_index = 0, chn_buf_num = 2,             chn_y_offset[0] = 0x0, chn_u_offset[0] = 0x57800, chn_v_offset[0] = 0x6d600,             chn_y_offset[1] = 0x84000, chn_u_offset[1] = 0xdb800, chn_v_offset[1] = 0xf1600,             chn_y_offset[2] = 0x108000, chn_u_offset[2] = 0x15f800, chn_v_offset[2] = 0x175600,             chn_y_offset[3] = 0x18c000, chn_u_offset[3] = 0x1e3800, chn_v_offset[3] = 0x1f9600
+[    0.232895] ak_vb2_dc_alloc 2522 chn:0-0-1
+[    0.232911] ak_vb2_dc_alloc vaddr:c5193000, dma_addr:0x81a5e000, size:540672, users:0/2
+[    0.232923] ak_vb2_dc_cookie 2632
+[    0.232935] ak_vb2_dc_alloc 2522 chn:0-0-1
+[    0.232947] ak_vb2_dc_alloc vaddr:c5217000, dma_addr:0x81ae2000, size:540672, users:1/2
+[    0.232957] ak_vb2_dc_cookie 2632
+[    0.232999] vaddr [c382cf80]
+[    0.233009] start_addr:c382cf80, v4l2_buf.length:540672
+[    0.233022] start_addr:c38b0f80, v4l2_buf.length:540672
+[    0.233047] ak_vb2_queue_setup chn:0-0-2 *num_buffers:2, sizeimage:737280
+[    0.233055] node_pp_set_chn_output_format_params
+[    0.233073] PP(INFO):[pp_set_chn_res][730] chn_width:640 chn_height:384
+[    0.233291] priv_dma_alloc req_len:1474560, dma_addr:0x81b66000, act_len:1474560
+[    0.233344] PP(INFO):[pp_set_chn_buf_addr][827] profile_id = 0, chn_id = 2, chn_frame_yuv_size = 1474560,             chn_buf_paddr = 0x81b66000, chn_buf_vaddr = 0xc52a0000, is_alloc = 1,             chn_buf_start_index = 0, chn_buf_num = 2,             chn_y_offset[0] = 0x0, chn_u_offset[0] = 0x280, chn_v_offset[0] = 0x500,             chn_y_offset[1] = 0xb4000, chn_u_offset[1] = 0xb4280, chn_v_offset[1] = 0xb4500,             chn_y_offset[2] = 0x168000, chn_u_offset[2] = 0x168280, chn_v_offset[2] = 0x168500,             chn_y_offset[3] = 0x21c000, chn_u_offset[3] = 0x21c280, chn_v_offset[3] = 0x21c500
+[    0.233373] ak_vb2_dc_alloc 2522 chn:0-0-2
+[    0.233388] ak_vb2_dc_alloc vaddr:c52a0000, dma_addr:0x81b66000, size:737280, users:0/2
+[    0.233400] ak_vb2_dc_cookie 2632
+[    0.233422] ak_vb2_dc_alloc 2522 chn:0-0-2
+[    0.233434] ak_vb2_dc_alloc vaddr:c5354000, dma_addr:0x81c1a000, size:737280, users:1/2
+[    0.233444] ak_vb2_dc_cookie 2632
+[    0.233486] vaddr [c382cf80]
+[    0.233496] start_addr:c382cf80, v4l2_buf.length:737280
+[    0.233510] start_addr:c38e0f80, v4l2_buf.length:737280
+[    0.233518] isp_quick_start_vi_enable isp_qs_set_chnn_enable
+[    0.233528] vi_dev_set_chn_status, chn_id:0, buffer_num:1
+[    0.233536] set_v4l2_qbuf, buffer_num:1
+[    0.233557] VIDIOC_STREAMON
+[    0.233580] ak_vb2_start_streaming 2150 chn:0-0-0
+[    0.237224] ak3918av100_factor_clk: Waiting 0xf000800c:(0x9c061f) shift 9 mask 0x1 timeout
+[    0.237263] mipi_dphy_top_clk_init get mipi_dphy_cfgclk= 100 (HZ)
+[    0.237314] node_pp_first_chn_start_init,iput_id:0, output_fps:15
+[    0.241539] sc2337p_sen_init_func sensor_mode MASTER
+[    0.241551] priv->fast_fps_flag:0
+[    0.241560] para_num:156, MAX_FPS:30
+[    0.241568] aov_info_num:0, aov_flag:0
+[    0.241587] ak_sensor_parms_init_f rb_rows:4, 0, 4, 156
+[    0.241596] calc_vts_tmp 3600000, pclk_freq=79200000 
+[    0.241604] priv->fast_fps_flag:0, para_num:156
+[    0.242342] __set_reg_exp_time, exp:358
+[    0.265182] init exp_again:358-256, priv->fps_info.to_fps:15
+[    0.265857] __set_reg_exp_time, exp:358
+[    0.278551] vts reg_H:00000009 reg_L:0000005d param_vts:2397
+[    0.278564] sc2337p_sen_init_func hts 0 vts 2397 pclk 79200000
+[    0.279089] addr 30, 0x4816:61
+[    0.279108] vi_dev_set_chn_status, chn_id:1, buffer_num:2
+[    0.279117] set_v4l2_qbuf, buffer_num:2
+[    0.279154] VIDIOC_STREAMON
+[    0.279185] ak_vb2_start_streaming 2150 chn:0-0-1
+[    0.279202] vi_dev_set_chn_status, chn_id:2, buffer_num:2
+[    0.279210] set_v4l2_qbuf, buffer_num:2
+[    0.279228] VIDIOC_STREAMON
+[    0.279245] ak_vb2_start_streaming 2150 chn:0-0-2
+[    0.279259] ak_quick_start_probe isp_quick_start_vi_enable ok
+[    0.279335] venc_adapter_open: rate: 266240000
+[    0.279366] [270]:[venc_cb_init_reg:846]: mapping, start: 0xc49c0000, len: 0x00010000
+[    0.279366]  
+[    0.279384] [270]:[venc_cb_init_reg:857]: init venc reg, va: 0xc49c0000, pa: 0x21400000, len: 0x00010000
+[    0.279384]  
+[    0.279399] --AKV AV100 Encoder Lib V1.1.17--
+[    0.279484] ## AKV_Encoder_Init OK!
+[    0.279506] ch /dev/venc-chn0 venc 2560x1440 fps:15
+[    0.279536] Use H264 profile to alloc DMA, actual profile: 0x1000001
+[    0.279642] [271]:[venc_check_dma_memory_info:1202]: block[0] 14528  
+[    0.279664] [271]:[venc_check_dma_memory_info:1202]: block[1] 1904  
+[    0.279675] [271]:[venc_check_dma_memory_info:1202]: block[2] 25600  
+[    0.279686] [271]:[venc_check_dma_memory_info:1202]: block[3] 16416  
+[    0.279698] [271]:[venc_check_dma_memory_info:1202]: block[4] 6824960  
+[    0.279709] [271]:[venc_check_dma_memory_info:1202]: block[5] 40512  
+[    0.279720] [271]:[venc_check_dma_memory_info:1202]: block[6] 86560  
+[    0.279731] [271]:[venc_check_dma_memory_info:1202]: block[7] 29248  
+[    0.280113] pp_frame_start:1
+[    0.280165] b2i_pp_chn_init chn:0 ,w:2560, h:1440
+[    0.280576] fast_ae_work seq=0, seq_skip = 0, fend_count:0
+[    0.280601] first_frame_output dev_0_seq = 0,sts=0, olny_meter_first:0 
+[    0.280621] [metering] set exp_type = 0 
+[    0.280632] [metering]: est_ae = (256-256-256-358)
+[    0.281149] logic_id:0, check is not stable
+[    0.281324] venc_dma_alloc req_len:7039744, dma_addr:2177687552, act_len:7041024
+[    0.281350] Video encoder external dma pool size [716800]
+[    0.281517] venc_dma_alloc req_len:716800, dma_addr:2184728576, act_len:716800
+[    0.281555] Alloc external dma memory [716800] bytes vaddr c5ada000 .
+[    0.281680] ## CU size only for H265 !!!!!!!!
+[    0.281707] ## IpDelta set success, IPDelta = 3
+[    0.281720]  ## Smart_GOPlen set 150; Smart_Quality set 20 
+[    0.281728] ## Use the external stream buffer!
+[    0.281737] ## ChangePos invalid, it will adjust!!
+[    0.281873] [273]:[venc_dma_pool_malloc:625]: dma pool malloc 86560 ok  
+[    0.281966] [273]:[venc_dma_pool_malloc:625]: dma pool malloc 1904 ok  
+[    0.281995] [273]:[venc_dma_pool_malloc:625]: dma pool malloc 25600 ok  
+[    0.282072] [273]:[venc_dma_pool_malloc:625]: dma pool malloc 29248 ok  
+[    0.282177] [273]:[venc_dma_pool_malloc:625]: dma pool malloc 16416 ok  
+[    0.282222] [273]:[venc_dma_pool_malloc:625]: dma pool malloc 6824960 ok  
+[    0.282235] [273]:[venc_dma_pool_malloc:625]: dma pool malloc 40512 ok  
+[    0.282483] ## AKV_Encoder_Open OK, handle=0xc3af0000, stream buf size = 921600
+[    0.282493] ##       eProfile         = AVC_MAIN
+[    0.282501] ##       FrameWidth       = 2560
+[    0.282508] ##       FrameHeight      = 1440
+[    0.282515] ##       eRCMode          = AVBR
+[    0.282523] ##       eChromaMode      = CHROMA_4_2_0
+[    0.282531] ##       eGdrMode         = GDR_OFF
+[    0.282538] ##       TargetBitRate    = 1536 Kbits/s
+[    0.282545] ##       MaxBitRate       = 1536 Kbits/s
+[    0.282553] ##       EncFrameRate     = 15
+[    0.282560] ##       InitialSliceQP   = 38
+[    0.282568] ##       MinQP            = 28(28)
+[    0.282575] ##       MaxQP            = 48(38)
+[    0.282583] ##       GopLength        = 150
+[    0.282590] ##       GopNumB          = 0
+[    0.282596] ##       NumSlices        = 1
+[    0.282605] ##       EncLevel         = AK_HEVC_AVC_LEVEL_5
+[    0.282613] ##       uPriority        = 0
+[    0.282620] ##       pCbParam         = 0xc5b8c004
+[    0.282627] ##       uIpDelta         = 3
+[    0.282637] ##       bEnableMMA       = TRUE
+[    0.282644] ##       MVVRange_factor  = 40
+[    0.282651] ##       bEnableSRD       = FALSE
+[    0.282658] ##       SmartMode        = 2
+[    0.282665] ##       SmartStaticValue = 550
+[    0.282672] ##       SmartGopLength   = 150
+[    0.282679] ##       SmartQuality     = 20
+[    0.282685] ## AKV: L2 Cache Enabled.
+[    0.282699] [274]:[venc_create_chn:2410]: Video encoder open success
+[    0.282699]  
+[    0.282758] [274]:[venc_create_chn:2441]: exit....
+[    0.282758]  
+[    0.282877] Venc [0] restore actual profile 0x1000001
+[    0.282907] quick_start_venc_main vi0 venc (2560x1440) type 2 mode 1
+[    0.283013] quick_start_venc_main handle_id = 0 , -1, -1
+[    0.283037] handle_id 0 chn 0 sid 0
+[    0.283117] [274]:[venc_bind_isp:4117]: chn 0 get bridge chn 
+[    0.283117]  
+[    0.283145] b2e_encode_bind_isp_channel input#0,chn#0
+[    0.283156] b2e_encode_bind_isp_channel encode_format:2,isp_chn_index:0
+[    0.283174] [274]:[venc_bind_isp:4164]: chn_id 0 isp_chn:0,sensor:0
+[    0.283174]  
+[    0.283213] [274]:[venc_start_chn:5253]: start venc id:0,chn_id 0  
+[    0.283230] quick_isp_timestamp: start:205 ms end:274 ms
+[    0.283238] <ak_quick_start_probe> register miscdev OK
+[    0.283613] svp model type:7 tragerType:2 conf:/usr/modules/model_0x0A00000A.bin
+[    0.284128] /usr/modules/model_0x0A00000A.bin is not exist
+[    0.284143] open /usr/modules/model_0x0A00000A.bin failed
+[    0.284432] kload:/init/ak_mci.ko
+[    0.284933] romfs: [romfs] file_atual_size:37608
+[    0.288598] load_module->ak_mci
+[    0.289073] AK MCI Driver  Module_init
+[    0.289800] of_get_named_gpiod_flags: can't parse 'power-pins' property of node '/soc/mmc2@201B0000[0]'
+[    0.289823] of_get_named_gpiod_flags: can't parse 'rst-pins' property of node '/soc/mmc2@201B0000[0]'
+[    0.289844] akmci 201b0000.mmc2: akmci_probe : SDIO
+[    0.291110] card_status@probe =1.(1=CARD_PLUGED, 0=CARD_UNPLUGED)
+[    0.291331] akmci 201b0000.mmc2: GPIO lookup for consumer wp
+[    0.291348] akmci 201b0000.mmc2: using device tree for GPIO lookup
+[    0.291367] of_get_named_gpiod_flags: can't parse 'wp-gpios' property of node '/soc/mmc2@201B0000[0]'
+[    0.291382] of_get_named_gpiod_flags: can't parse 'wp-gpio' property of node '/soc/mmc2@201B0000[0]'
+[    0.291395] akmci 201b0000.mmc2: using lookup tables for GPIO lookup
+[    0.291409] akmci 201b0000.mmc2: lookup for GPIO wp failed
+[    0.291728] akmci 201b0000.mmc2: gclk = 200000000 Hz. div_l=249, div_h=249
+[    0.291746] akmci 201b0000.mmc2: ios->clock = 400000 Hz. host->bus_clock = 400000 Hz
+[    0.310531] logic_id:0, pp_chn1_frame_done:1
+[    0.317365] akmci_hw_reset done
+[    0.319032] akmci 201b0000.mmc2: Mci2 Interface.using l2dma.sdio irq detect mode:plugin alway.
+[    0.319407] kload:/init/aic8800m40b_netdrv.ko skb_addr_save=1
+[    0.319852] romfs: [romfs] file_atual_size:76428
+[    0.326202] load_module->aic8800_netdrv
+[    0.326892] AICWFDBG(LOGTRACE)       >>> rwnx_mod_init()
+[    0.326913] rwnx v6.5.2.7 - d5570294 (master)
+[    0.326921] RELEASE DATE:2024_0520_1150 
+[    0.346796] ## ChangePos invalid, it will adjust!! ## Smart_GOPlen set 150; Smart_Quality set 20 
+[    0.346829] ## channel will be re-created:
+[    0.346844] ##       eProfile is changed, from AVC_MAIN to HEVC_MAIN
+[    0.347066] [338]:[venc_dma_pool_malloc:625]: dma pool malloc 86560 ok  
+[    0.347150] [338]:[venc_dma_pool_malloc:625]: dma pool malloc 1904 ok  
+[    0.347180] [338]:[venc_dma_pool_malloc:625]: dma pool malloc 25600 ok  
+[    0.347265] [338]:[venc_dma_pool_malloc:625]: dma pool malloc 29248 ok  
+[    0.347372] [338]:[venc_dma_pool_malloc:625]: dma pool malloc 16416 ok  
+[    0.347416] [338]:[venc_dma_pool_malloc:625]: dma pool malloc 6425600 ok  
+[    0.347430] [338]:[venc_dma_pool_malloc:625]: dma pool malloc 54720 ok  
+[    0.347742] ## AKV_Encoder_Set_Parameters_Ext:(Restart), handle = 0xc3af0000
+[    0.347753] ##       eProfile         = HEVC_MAIN
+[    0.347761] ##       FrameWidth       = 2560
+[    0.347769] ##       FrameHeight      = 1440
+[    0.347776] ##       eRCMode          = AVBR
+[    0.347783] ##       eChromaMode      = CHROMA_4_2_0
+[    0.347791] ##       eGdrMode         = GDR_OFF
+[    0.347801] ##       TargetBitRate    = 1536 Kbits/s
+[    0.347809] ##       MaxBitRate       = 1536 Kbits/s
+[    0.347816] ##       EncFrameRate     = 15
+[    0.347823] ##       InitialSliceQP   = 38
+[    0.347831] ##       MinQP            = 28(28)
+[    0.347839] ##       MaxQP            = 48(38)
+[    0.347846] ##       GopLength        = 150
+[    0.347853] ##       GopNumB          = 0
+[    0.347860] ##       NumSlices        = 1
+[    0.347868] ##       EncLevel         = AK_HEVC_AVC_LEVEL_5
+[    0.347876] ##       uPriority        = 0
+[    0.347883] ##       pCbParam         = 0xc5b8c004
+[    0.347899] ## AKV_Encoder_StrictlyLimit_FrameSize OK, handle=0xc3af0000, uMaxSize = 700
+[    0.348272] [339]missing. sm[0] miss_cnt[0]
+[    0.348287] call venc bridge start fail .
+[    0.348520] fast_ae_work seq=0, seq_skip = 0, fend_count:1
+[    0.349503] dev_0_seq = 1, ae = (256,256,256,358), sts=0, lumi(avg,target) = (51,42)
+[    0.349527] awb_gain: 492-256-484 
+[    0.349538] [fast_ae] long_exp_time:3000 
+[    0.349557] [fast_ae] est_ae:(256,256,256,294) 
+[    0.349576] [metering]: est_ae = (256-256-256-294)
+[    0.349614] other_mode = -1, dev:0
+[    0.349622] daynight_mode_independent = 0 
+[    0.349632] curing_day_night_mode:0, env:6, night_threshold:360, pre_mode:1
+[    0.349643]  isp_quick_start_mode_set, night_mode_light_select:0
+[    0.349653] [0]set_ircut mode(0 0)
+[    0.349775] ircut set start 0 ret 0
+[    0.349907] ircuta set nb:57 to 0 
+[    0.349935] ircutb set nb:59 to 1 
+[    0.349950] ircut id=0, store_num:0
+[    0.352543] light_gpio_nr = 55, on_off = 0 
+[    0.352570]  isp_quick_start_mode_set pre_mode:1, curing_day_night_mode:0
+[    0.352590] 
+[    0.352590]  [dev_0] seq = 1, env = 6, mode = 0 
+[    0.354565] __set_reg_exp_time, exp:294
+[    0.357255] logic_id:0, check is not stable
+[    0.357348] wait ircut reset 150ms
+[    0.378980] pmc_wakeup_source BUTTON_WAKEUP success.
+[    0.389087] /usr/modules/model_0x0A00000A.bin is not exist
+[    0.389101] open /usr/modules/model_0x0A00000A.bin failed
+[    0.413801] fast_ae_work seq=1, seq_skip = 1, fend_count:2
+[    0.414957] dev_0_seq = 2, ae = (256,256,256,358), sts=5, lumi(avg,target) = (51,42)
+[    0.415025] awb_gain: 492-256-484 
+[    0.415067] [fast_ae] ae_hist=[1-0-0-358]
+[    0.415082] [fast_ae] lumi=51, unit=1797,ae_value=294, ref=1
+[    0.415096] [fast_ae] est_ae:(256,256,256,294) 
+[    0.415116] [metering]: est_ae = (256-256-256-294)
+[    0.421376] logic_id:0, check is not stable
+[    0.421653] ircut switch interMs:71
+[    0.480380] fast_ae_work seq=2, seq_skip = 1, fend_count:3
+[    0.481431] dev_0_seq = 3, ae = (256,256,256,358), sts=5, lumi(avg,target) = (51,42)
+[    0.481483] awb_gain: 492-256-484 
+[    0.481536] [fast_ae] ae_hist=[1-0-294-358]
+[    0.481569] [fast_ae] lumi=51, unit=1797,ae_value=336, ref=1
+[    0.481602] [fast_ae] est_ae:(256,256,256,336) 
+[    0.481642] [metering]: est_ae = (256-256-256-336)
+[    0.485001] __set_reg_exp_time, exp:336
+[    0.489061] logic_id:0, check is not stable
+[    0.508342] /usr/modules/model_0x0A00000A.bin is not exist
+[    0.508363] open /usr/modules/model_0x0A00000A.bin failed
+[    0.518188] restore_ircut id=0, gpio_a:57, gpio_b:59, store_num:1
+[    0.518206] restore_ircut set nb:57 to 0 
+[    0.518226] restore_ircut set nb:59 to 0 
+[    0.528755] ircut set end 0 ret 0
+[    0.546975] fast_ae_work seq=3, seq_skip = 1, fend_count:4
+[    0.548008] dev_0_seq = 4, ae = (256,256,256,294), sts=5, lumi(avg,target) = (41,42)
+[    0.548054] awb_gain: 492-256-484 
+[    0.548074] [fast_ae] dev_0_seq=4, fastae_stable 
+[    0.548111] [fast_ae] est_ae:(256,256,256,297) 
+[    0.548148] [metering]: est_ae = (256-256-256-297)
+[    0.548251] sensor_set_fast_ae-exp_time:297
+[    0.548282] sensor->fps:15
+[    0.548292] sc2337p_set_init_fps, fps = 15
+[    0.548347] fps_ctrl_update_intput, ctrl_in_fps:15, ctrl_out_fps:15 
+[    0.548368] fps_ctrl_update_intput, ctrl_in_fps:15, ctrl_out_fps:15 
+[    0.548384] fps_ctrl_update_intput, ctrl_in_fps:15, ctrl_out_fps:15 
+[    0.548400] fps_ctrl_update_intput, ctrl_in_fps:15, ctrl_out_fps:15 
+[    0.548424] SET_SENSOR_FPS 15 succeedded!
+[    0.552100] __set_reg_exp_time, exp:297
+[    0.577126] b2i_pp_chn_init chn:1 ,w:800, h:448
+[    0.577271] b2i_pp_chn_init chn:2 ,w:640, h:384
+[    0.577938] ## max nalu size = 4900, type: I, stream 0xc3af0000
+[    0.613526] fast_ae_work seq=4, seq_skip = 1, fend_count:5
+[    0.614685] dev_0_seq = 5, ae = (256,256,256,294), sts=6, lumi(avg,target) = (41,42)
+[    0.614777] awb_gain: 492-256-484 
+[    0.619815] /usr/modules/model_0x0A00000A.bin is not exist
+[    0.619953] open /usr/modules/model_0x0A00000A.bin failed
+[    0.680104] fast_ae_work seq=5, seq_skip = 1, fend_count:6
+[    0.681234] dev_0_seq = 6, ae = (256,256,256,336), sts=6, lumi(avg,target) = (48,42)
+[    0.681334] awb_gain: 492-256-484 
+[    0.681390] [metering] set exp_type = 1 
+[    0.681401] [metering] set exp_type = 1 
+[    0.681478] save_mis_chn_info dev0 /etc/jffs2/vi_config.bin
+[    0.684088] fast_ae_table_update, ae:91648->76032
+[    0.737702] /usr/modules/model_0x0A00000A.bin is not exist
+[    0.737725] open /usr/modules/model_0x0A00000A.bin failed
+[    0.746678] fast_ae_work seq=6, seq_skip = 1, fend_count:7
+[    0.748029] dev_0_seq = 7, ae = (256,256,256,297), sts=8, lumi(avg,target) = (42,42)
+[    0.748055] awb_gain: 492-256-484 
+[    0.813289] fast_ae_work seq=7, seq_skip = 1, fend_count:8
+[    0.814490] dev_0_seq = 8, ae = (256,256,256,297), sts=8, lumi(avg,target) = (42,42)
+[    0.814571] awb_gain: 492-256-484 
+[    0.844447] /usr/modules/model_0x0A00000A.bin is not exist
+[    0.844469] open /usr/modules/model_0x0A00000A.bin failed
+[    0.879859] fast_ae_work seq=8, seq_skip = 1, fend_count:9
+[    0.880996] dev_0_seq = 9, ae = (256,256,256,297), sts=8, lumi(avg,target) = (42,42)
+[    0.881094] awb_gain: 492-256-484 
+[    0.954425] /usr/modules/model_0x0A00000A.bin is not exist
+[    0.954452] open /usr/modules/model_0x0A00000A.bin failed
+[    1.066231] /usr/modules/model_0x0A00000A.bin is not exist
+[    1.066253] open /usr/modules/model_0x0A00000A.bin failed
+[    1.169176] /usr/modules/model_0x0A00000A.bin is not exist
+[    1.169265] open /usr/modules/model_0x0A00000A.bin failed
+[    1.286032] /usr/modules/model_0x0A00000A.bin is not exist
+[    1.286058] open /usr/modules/model_0x0A00000A.bin failed
+[    1.388562] /usr/modules/model_0x0A00000A.bin is not exist
+[    1.388585] open /usr/modules/model_0x0A00000A.bin failed
+[    1.507235] /usr/modules/model_0x0A00000A.bin is not exist
+[    1.507319] open /usr/modules/model_0x0A00000A.bin failed
+[    1.620152] /usr/modules/model_0x0A00000A.bin is not exist
+[    1.620260] open /usr/modules/model_0x0A00000A.bin failed
+[    1.726944] /usr/modules/model_0x0A00000A.bin is not exist
+[    1.726966] open /usr/modules/model_0x0A00000A.bin failed
+[    1.837947] /usr/modules/model_0x0A00000A.bin is not exist
+[    1.838004] open /usr/modules/model_0x0A00000A.bin failed
+[    1.943610] /usr/modules/model_0x0A00000A.bin is not exist
+[    1.943632] open /usr/modules/model_0x0A00000A.bin failed
+[    2.055516] /usr/modules/model_0x0A00000A.bin is not exist
+[    2.055538] open /usr/modules/model_0x0A00000A.bin failed
+[    2.163812] /usr/modules/model_0x0A00000A.bin is not exist
+[    2.163905] open /usr/modules/model_0x0A00000A.bin failed
+[    2.277483] /usr/modules/model_0x0A00000A.bin is not exist
+[    2.277505] open /usr/modules/model_0x0A00000A.bin failed
+[    2.374668] mmc0: error -110 whilst initialising SDIO card
+[    2.384710] /usr/modules/model_0x0A00000A.bin is not exist
+[    2.384730] open /usr/modules/model_0x0A00000A.bin failed
+[    2.396621] akmci 201b0000.mmc2: gclk = 200000000 Hz. div_l=255, div_h=255
+[    2.396639] akmci 201b0000.mmc2: ios->clock = 390625 Hz. host->bus_clock = 390625 Hz
+[    2.421097] akmci_hw_reset done
+[    2.495805] /usr/modules/model_0x0A00000A.bin is not exist
+[    2.495832] open /usr/modules/model_0x0A00000A.bin failed
+[    2.598515] /usr/modules/model_0x0A00000A.bin is not exist
+[    2.598537] open /usr/modules/model_0x0A00000A.bin failed
+[    2.718106] /usr/modules/model_0x0A00000A.bin is not exist
+[    2.718127] open /usr/modules/model_0x0A00000A.bin failed
+[    2.825207] /usr/modules/model_0x0A00000A.bin is not exist
+[    2.825340] open /usr/modules/model_0x0A00000A.bin failed
+[    2.932269] /usr/modules/model_0x0A00000A.bin is not exist
+[    2.932291] open /usr/modules/model_0x0A00000A.bin failed
+[    3.038566] /usr/modules/model_0x0A00000A.bin is not exist
+[    3.038615] open /usr/modules/model_0x0A00000A.bin failed
+[    3.158218] /usr/modules/model_0x0A00000A.bin is not exist
+[    3.158302] open /usr/modules/model_0x0A00000A.bin failed
+[    3.258514] /usr/modules/model_0x0A00000A.bin is not exist
+[    3.258536] open /usr/modules/model_0x0A00000A.bin failed
+[    3.373207] /usr/modules/model_0x0A00000A.bin is not exist
+[    3.373298] open /usr/modules/model_0x0A00000A.bin failed
+[    3.486348] /usr/modules/model_0x0A00000A.bin is not exist
+[    3.486460] open /usr/modules/model_0x0A00000A.bin failed
+[    3.588514] /usr/modules/model_0x0A00000A.bin is not exist
+[    3.588536] open /usr/modules/model_0x0A00000A.bin failed
+[    3.701727] /usr/modules/model_0x0A00000A.bin is not exist
+[    3.701788] open /usr/modules/model_0x0A00000A.bin failed
+[    3.818559] /usr/modules/model_0x0A00000A.bin is not exist
+[    3.818718] open /usr/modules/model_0x0A00000A.bin failed
+[    3.926655] /usr/modules/model_0x0A00000A.bin is not exist
+[    3.926677] open /usr/modules/model_0x0A00000A.bin failed
+[    4.029980] /usr/modules/model_0x0A00000A.bin is not exist
+[    4.030040] open /usr/modules/model_0x0A00000A.bin failed
+[    4.152759] /usr/modules/model_0x0A00000A.bin is not exist
+[    4.152878] open /usr/modules/model_0x0A00000A.bin failed
+[    4.249699] /usr/modules/model_0x0A00000A.bin is not exist
+[    4.249722] open /usr/modules/model_0x0A00000A.bin failed
+[    4.358956] /usr/modules/model_0x0A00000A.bin is not exist
+[    4.359122] open /usr/modules/model_0x0A00000A.bin failed
+[    4.474345] /usr/modules/model_0x0A00000A.bin is not exist
+[    4.474367] open /usr/modules/model_0x0A00000A.bin failed
+[    4.582445] /usr/modules/model_0x0A00000A.bin is not exist
+[    4.582467] open /usr/modules/model_0x0A00000A.bin failed
+[    4.695764] /usr/modules/model_0x0A00000A.bin is not exist
+[    4.695793] open /usr/modules/model_0x0A00000A.bin failed
+[    4.801836] /usr/modules/model_0x0A00000A.bin is not exist
+[    4.801859] open /usr/modules/model_0x0A00000A.bin failed
+[    4.915449] /usr/modules/model_0x0A00000A.bin is not exist
+[    4.915478] open /usr/modules/model_0x0A00000A.bin failed
+[    5.019089] /usr/modules/model_0x0A00000A.bin is not exist
+[    5.019262] open /usr/modules/model_0x0A00000A.bin failed
+[    5.128515] /usr/modules/model_0x0A00000A.bin is not exist
+[    5.128537] open /usr/modules/model_0x0A00000A.bin failed
+[    5.238834] /usr/modules/model_0x0A00000A.bin is not exist
+[    5.238857] open /usr/modules/model_0x0A00000A.bin failed
+[    5.352314] /usr/modules/model_0x0A00000A.bin is not exist
+[    5.352376] open /usr/modules/model_0x0A00000A.bin failed
+[    5.371852] ## max nalu size = 6075, type: P, stream 0xc3af0000
+[    5.458512] /usr/modules/model_0x0A00000A.bin is not exist
+[    5.458535] open /usr/modules/model_0x0A00000A.bin failed
+[    5.571752] /usr/modules/model_0x0A00000A.bin is not exist
+[    5.571774] open /usr/modules/model_0x0A00000A.bin failed
+[    5.684395] /usr/modules/model_0x0A00000A.bin is not exist
+[    5.684533] open /usr/modules/model_0x0A00000A.bin failed
+[    5.788515] /usr/modules/model_0x0A00000A.bin is not exist
+[    5.788536] open /usr/modules/model_0x0A00000A.bin failed
+[    5.905950] /usr/modules/model_0x0A00000A.bin is not exist
+[    5.905972] open /usr/modules/model_0x0A00000A.bin failed
+[    6.019571] /usr/modules/model_0x0A00000A.bin is not exist
+[    6.019739] open /usr/modules/model_0x0A00000A.bin failed
+[    6.123935] /usr/modules/model_0x0A00000A.bin is not exist
+[    6.123957] open /usr/modules/model_0x0A00000A.bin failed
+[    6.233191] /usr/modules/model_0x0A00000A.bin is not exist
+[    6.233220] open /usr/modules/model_0x0A00000A.bin failed
+[    6.329486] finit_module failed ret=-19 
+[    6.329520] kload:/init/ak_uio.ko
+[    6.330922] load_module->ak_uio
+[    6.332035] ak_uio: register uio device successfully with irq: -1!
+[    6.332272] kload:/init/ak_efuse.ko
+[    6.332973] romfs: [romfs] file_atual_size:17100
+[    6.334929] load_module->ak_efuse
+[    6.335538] eFuse library version: 1.00.07
+[    6.338167] kload:/init/ak_npu.ko
+[    6.338876] romfs: [romfs] file_atual_size:328724
+[    6.346958] /usr/modules/model_0x0A00000A.bin is not exist
+[    6.347060] open /usr/modules/model_0x0A00000A.bin failed
+[    6.384694] load_module->ak_npu
+[    6.385334] anyka npu driver
+[    6.386292] pa_datamove_start 0x21120000 pa_datamove_len 0xfffff irq_datamove 21 va_datamove_start 0xc6800000
+[    6.386315] clk_rate=286666666 pa_start=0x21300000 pa_len=0xfffff irq=27 va_start=0xc6600000
+[    6.386322] anyka npu init successful
+[    6.386532] initm:23000,skip
+[    6.386580] Freeing unused kernel memory: 140K
+[    6.388033] romfs: [romfs] file_atual_size:776072
+[    6.410534] __set_reg_exp_time, exp:298
+[    6.455123] /usr/modules/model_0x0A00000A.bin is not exist
+[    6.455145] open /usr/modules/model_0x0A00000A.bin failed
+[    6.477738] __set_reg_exp_time, exp:300
+[    6.528067] romfs: [romfs] file_atual_size:5947012
+[    6.543795] __set_reg_exp_time, exp:302
+[    6.570361] ## max nalu size = 8048, type: P, stream 0xc3af0000
+[    6.570765] romfs: [romfs] file_atual_size:986512
+[    6.571181] /usr/modules/model_0x0A00000A.bin is exist
+[    6.571258] IOC_NPU_HW_RESET success
+[    6.571270] version: V1.0.00
+[    6.571348] IOC_NPU_INIT success
+[    6.571370] nna_version libak_nna_h322d_V1.00.00_debug20251104
+[    6.571379] nne_version libak_nne_h322d_V1.0.00_debug20250725
+[    6.611312] __set_reg_exp_time, exp:304
+[    6.677272] __set_reg_exp_time, exp:306
+[    6.734071] romfs: [romfs] file_atual_size:25356
+[    6.744519] __set_reg_exp_time, exp:308
+[    6.769186] romfs: [romfs] file_atual_size:518012
+[    6.776682] IOC_NNA_CREATE_CHN npu_handle c03ed7c0 nna_handle   (null) channel_id 0
+[    6.776732] npu detect interval: 143 ms, max_chn: 1
+[    6.947426] error: node_pp_frame_end_proc 7365 NoBuf chn:0-0-2, id:0
+[    6.947542] VENC_BRIDGE_FRAME_MISS_CH1_CORE_1
+[    6.955647] __set_reg_exp_time, exp:310
+[    6.975000] ## max nalu size = 8306, type: P, stream 0xc3af0000
+[    7.014199] __set_reg_exp_time, exp:312
+[    7.075865] __set_reg_exp_time, exp:314
+[11988][NK_PF_MISC_GetSkbPtr][363] [ERROR] ioctl error
+[11988][NK_LOS2UWLAN_GetSkbPtr][3247] [ERROR] ERR_UNKNOWN!
+[11988][NK_PF_OS_MutexUnlock][243] [ERROR] bad para
+[70-01-01 00:00:11][       5.405s E] [NK_WIFI_LOS_GetSkbPtr:797] NK_LOS2UWLAN_GetSkbPtr failed
+[70-01-01 00:00:11][       5.406s T] [NK_DEVMSG_COM_Init:736] wifi skb ptr: 0
+[70-01-01 00:00:12][       5.471s E] [NK_Check_UbootCustom:90] Check md5 error, md5:8a1e3287882db241af7ec9a7d45c5928 strlen:32, md5 source ff:ff:ff:ff
+[70-01-01 00:00:12][       5.510s E] [CFG_PareJsonMcuOem:405] ======mcu.json don't pare v1 Led
+[70-01-01 00:00:12][       5.510s E] [CFG_PareJsonMcuOem:440] ======mcu.json don't pare v1 Key
+[      12.503s][MB][MEDIABUF_init:649] media buf init success
+[      12.521s][MB][NK_MEDIABUFFER_init:398] NEW MB:ch0_0.264 2.00MB(2097192)@0x0xb6b88008 max_user:12 entrysize:40
+[      12.550s][MB][NK_MEDIABUFFER_init:398] NEW MB:ch0_1.264 0.50MB(524328)@0x0xb6b07008 max_user:8 entrysize:40
+signo:11
+Segmentation Fault!
+DaemonActiveThread() app die ...
+DaemonActiveThread() app die ...
+DaemonActiveThread() app die ...
+DaemonActiveThread() app die ...
+DaemonActiveThread() app die ...
+DaemonActiveThread() app die ...
+DaemonActiveThread() app die ...
+DaemonActiveThread() app die ...
+DaemonActiveThread() app die ...
+DaemonActiveThread() app die ...
+DaemonActiveThread() app die ...
