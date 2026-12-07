@@ -1,0 +1,24 @@
+[
+  {
+    "code": "FINISH",
+    "wiki_status": "NONE",
+    "connectorId": "conn_file_default_10049644",
+    "dataSync": false,
+    "doc_type": "md",
+    "gmt_modified": 1783667750000,
+    "message": "索引构建成功",
+    "doc_id": "file_e49f0904588240e785855519f0a3aa42_10049644",
+    "categoryName": "默认类目",
+    "tags": [],
+    "wiki_error_message": null,
+    "ingestion_id": "84256a7acc0e4a08b2cad8b8e84d25fb",
+    "size": 89501,
+    "doc_name": "Camera_FAQ_Knowledge_Base",
+    "canDelete": true,
+    "source_id": "cate_a58349ed741942958b8f455100c86748_10049644",
+    "meta_extract_info": [],
+    "categoryId": "cate_a58349ed741942958b8f455100c86748_10049644",
+    "wiki_status_updated_at": null,
+    "status": "FINISH"
+  }
+]
