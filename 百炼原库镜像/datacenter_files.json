@@ -1,0 +1,41 @@
+[
+  {
+    "fileId": "file_e49f0904588240e785855519f0a3aa42_10049644",
+    "status": "PARSE_SUCCESS",
+    "fileName": "Camera_FAQ_Knowledge_Base.md",
+    "fileType": "md",
+    "parser": "DASHSCOPE_DOCMIND",
+    "sizeBytes": 89501,
+    "uploadTime": "2026-07-10 15:15:42",
+    "category": "cate_a58349ed741942958b8f455100c86748_10049644",
+    "autoId": 289608882,
+    "parseErrorMessage": "",
+    "categoryName": "默认类目"
+  },
+  {
+    "fileId": "file_8a9d19dfefbd417599e85488a11d8b94_10049644",
+    "status": "PARSE_SUCCESS",
+    "fileName": "Camera_FAQ_Knowledge_Base.md",
+    "fileType": "md",
+    "parser": "DASHSCOPE_DOCMIND",
+    "sizeBytes": 89501,
+    "uploadTime": "2026-07-10 15:14:21",
+    "category": "cate_a58349ed741942958b8f455100c86748_10049644",
+    "autoId": 289608341,
+    "parseErrorMessage": "",
+    "categoryName": "默认类目"
+  },
+  {
+    "fileId": "file_84fb5f2c381247ed94d336d0cbab6b64_10049644",
+    "status": "PARSE_SUCCESS",
+    "fileName": "Camera_FAQ_Knowledge_Base.md",
+    "fileType": "md",
+    "parser": "DASHSCOPE_DOCMIND",
+    "sizeBytes": 89501,
+    "uploadTime": "2026-07-10 15:10:29",
+    "category": "cate_a58349ed741942958b8f455100c86748_10049644",
+    "autoId": 289607251,
+    "parseErrorMessage": "",
+    "categoryName": "默认类目"
+  }
+]
