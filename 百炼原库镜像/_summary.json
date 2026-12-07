@@ -1,0 +1,14 @@
+{
+  "pulled_at": "2026-12-07 09:26:47",
+  "workspace": "llm-ge3uxfziq1q4jjqb",
+  "indices": [
+    {
+      "index_id": "flpbhn6uqk",
+      "name": "knowledge base",
+      "documents": 1,
+      "chunks": 250,
+      "failed": 0,
+      "dir": "百炼原库镜像\\knowledge base"
+    }
+  ]
+}
