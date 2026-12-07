@@ -1,0 +1,6 @@
+{"APNList1":{
+"A893204":{"A20601":[{"APN":"america.bics"},{"APN":"bicsapn"},{"APN":"asia.bics"}],"A20809":[{"APN":"america.bics"}]},
+"A898523":{"A334020":[{"APN":"wbdata"}],"A334030":[{"APN":"wbdata"}]},
+"A898502":{"A334020":[{"APN":"internet.itelcel.com"}]},
+"A895214":{"A334140":[{"APN":"mifi.m2m.fasttelecom.com"}]}}
+}

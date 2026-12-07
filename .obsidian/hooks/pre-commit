@@ -1,0 +1,21 @@
+#!/bin/sh
+# 提交前自动把超过 90 MiB 的文件挡在版本库之外。
+# 原因：GitHub 对单个 blob 硬限制 100 MB，超限会拒绝整个 push（GH001），
+# 并且大文件一旦进入 commit，删除文件再提交也无效，必须改写历史。
+# 被跳过的文件会写入 .git/info/exclude（仅本机生效，不会推送），
+# 其余笔记照常提交、推送，自动同步不会被卡住。
+# 注意：被跳过的文件不会备份到 GitHub，请自行存放到 Release / 网盘。
+
+MAX=94371840
+
+git diff --cached --name-only --diff-filter=ACM | while IFS= read -r f; do
+    [ -f "$f" ] || continue
+    sz=$(wc -c < "$f")
+    if [ "$sz" -gt "$MAX" ]; then
+        git reset -q HEAD -- "$f" || continue
+        grep -qxF "$f" .git/info/exclude 2>/dev/null || echo "$f" >> .git/info/exclude
+        echo "[大文件保护] 已跳过 ${sz} 字节的文件（未备份到 GitHub）: $f" >&2
+    fi
+done
+
+exit 0
