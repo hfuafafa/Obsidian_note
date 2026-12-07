@@ -6,8 +6,8 @@ cat /proc/interrupts
 ak_camera  
 encoder-irq
 ![[企业微信截图_17957470983155.png]]mipierr  
-cat /proc/umap/dual![](file:///C:/Users/17236/Documents/WXWork/1688855286846452/Cache/Image/2026-11/企业微信截图_17957472035670.png) cat /sys/sensor_sys/sensor_id
-![](file:///C:/Users/17236/Documents/WXWork/1688855286846452/Cache/Image/2026-11/企业微信截图_17957472382218.png)
+cat /proc/umap/dual![[企业微信截图_17957472035670.png]] cat /sys/sensor_sys/sensor_id
+![[企业微信截图_17957472382218.png]]
 
 ![[企业微信截图_17957473494454.png]]
 
