@@ -1,0 +1,1 @@
+![[Pasted image 20261210093818.png]]![[Video.mov]]![[Pasted image 20261210093844.png]]
