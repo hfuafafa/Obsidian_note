@@ -11,3 +11,4 @@ app_cmd.sh Config set $.Product.Default.System/WorkMode/IndoorMode true
 grep -n -i IndoorMode /etc/jffs2/json/System.json  
 grep -n -i "System/WorkMode/IndoorMode" /etc/jffs2/odm/product.json  
 =====================================================================
+![[修改指令.txt]]
