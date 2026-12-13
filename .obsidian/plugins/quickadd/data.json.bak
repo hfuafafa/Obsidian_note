@@ -1,37 +1,5 @@
 {
-  "choices": [
-    {
-      "id": "worklog-new",
-      "name": "新建工作记录",
-      "type": "Capture",
-      "command": true,
-      "appendLink": false,
-      "captureTo": "",
-      "captureToActiveFile": false,
-      "createInFolder": "工作记录",
-      "format": {
-        "enabled": true,
-        "format": "{{VALUE:状态}}{{VALUE:标题}}"
-      },
-      "insertAfter": {
-        "enabled": false,
-        "after": ""
-      },
-      "insertBefore": {
-        "enabled": false,
-        "before": ""
-      },
-      "fileExtension": "md",
-      "fileName": "{{VALUE:状态}}{{VALUE:标题}}",
-      "migrateFromVersion": "0.0.0",
-      "fileOpening": {
-        "location": "tab",
-        "direction": "vertical",
-        "mode": "default",
-        "focus": true
-      }
-    }
-  ],
+  "choices": [],
   "inputPrompt": "single-line",
   "persistInputPromptDrafts": true,
   "useSelectionAsCaptureValue": true,
