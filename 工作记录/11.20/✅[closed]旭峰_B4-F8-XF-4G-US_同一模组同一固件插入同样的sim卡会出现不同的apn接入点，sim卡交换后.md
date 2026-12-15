@@ -10,6 +10,7 @@ MCC/MNC:20809
 
 客户在国内验证：同一个固件，同一设备，插上同样ccid的sim卡检查发现apn会不一致（2台），将sim卡交换后恢复正常
 ![[Pasted image 20261204093149.png]]
+QCCID|NK_QuectelAt_GetDynamicPdpContext
 ![[企业微信截图_17961779276399.png]]
 由于当时线上排查的时候看不出明显异常，插入tf卡抓log后发现如上对比
 
