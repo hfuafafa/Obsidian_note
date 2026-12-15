@@ -24,4 +24,5 @@ C:\Users\17236#
 
 ![[11.16/attachments/kp2pshell]]
 
-
+常见错误码对应现象：
+-310 
