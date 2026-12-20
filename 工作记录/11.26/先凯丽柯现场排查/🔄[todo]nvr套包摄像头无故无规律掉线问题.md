@@ -19,4 +19,6 @@ PING 172.25.123.26 (172.25.123.26): 400 data bytes
 9 packets transmitted, 4 packets received, 55% packet loss  
   
 round-trip min/avg/max = 0.699/0.773/0.896 ms  ![[企业微信截图_17956943485148.png]]
-方案：更换高质量网线后观察
+下一步：更换高质量网线后观察
+
+已让客户给到完整环境公司复测，梁工
