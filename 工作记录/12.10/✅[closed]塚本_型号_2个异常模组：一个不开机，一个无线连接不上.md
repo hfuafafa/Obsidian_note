@@ -17,5 +17,6 @@ cat /etc/jffs2/config/device.json
         "DevOemSN":     "573130",  
         "DevUid":       "",  
         "UserKey":      ""  
-}[root@anyka ~]$ cat /firmware_build
+}
+[root@anyka ~]$ cat /firmware_build
 串口排查发现wifi模块未正常工作（关键log未保留记录），更换整个wifi模块后正常连接
